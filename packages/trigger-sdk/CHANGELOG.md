@@ -1,5 +1,14 @@
 # @trigger.dev/sdk
 
+## 4.5.10
+
+### Patch Changes
+
+- Fix a preloaded `chat.agent` run dropping an in-flight message when it retries after an out-of-memory error. The message being processed when the run hit the OOM is now recovered and re-run on the retry, instead of being skipped while the run waited for a new message. ([#4349](https://github.com/triggerdotdev/trigger.dev/pull/4349))
+- `AgentChat.reconnect()` now settles promptly when reconnecting to an idle chat instead of holding the connection open for the full long-poll window. Also upgrades the S2 streamstore client to 0.25 and moves realtime streams to S2's current hosts. ([#4349](https://github.com/triggerdotdev/trigger.dev/pull/4349))
+- Updated dependencies:
+  - `@trigger.dev/core@4.5.10`
+
 ## 4.5.9
 
 ### Patch Changes

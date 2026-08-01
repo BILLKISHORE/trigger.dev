@@ -1,5 +1,12 @@
 # @trigger.dev/react-hooks
 
+## 4.5.10
+
+### Patch Changes
+
+- Updated dependencies:
+  - `@trigger.dev/core@4.5.10`
+
 ## 4.5.9
 
 ### Patch Changes
